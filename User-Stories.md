@@ -2,11 +2,11 @@
 
 Claudia the microservice developer would like to:
 
-    * easily create a microservice:
-        * in Python, Java, Scala or SPL
-        * with runtime properties such as job name automatically set when the microservice is submitted.
-        * that can be packaged and easily consumed by Alec the application composer as a single entity.
-    * can evolve a microservice while maintaining compatibility to downstream services that subscribe to my data streams
+* easily create a microservice:
+    * in Python, Java, Scala or SPL
+    * with runtime properties such as job name automatically set when the microservice is submitted.
+    * that can be packaged and easily consumed by Alec the application composer as a single entity.
+* can evolve a microservice while maintaining compatibility to downstream services that subscribe to my data streams
 
 # Application Composer
 
