@@ -21,6 +21,7 @@ or that subscribe to or publish a specific topic. (e.g. what microservices exist
         * understand the data schema for any given topic that a microservice consumes or produces
 * easily submit a microservice with no knowledge of its internals or dependencies.
 * easily compose an application by connecting multiple microservices to make up an application
+* easily submit an application that is made up of multiple microservices
 * easily debug an application that is composed of multiple microservices:
     * be able to understand data flow
     * be able to inspect and monitor performance
